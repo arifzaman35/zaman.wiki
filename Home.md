@@ -1,0 +1,3 @@
+
+Lionel Messi smashed this 39-year-old history intended for aims scored on a Western european clb year in reference to his do not lik tip while in Barcelona's 4-1 glory in excess of Malaga with Saturday nights. Messi's finally purpose on the nights seemed to be his or her 68th on the year, bursting the prior single-season history connected with 67 fixed by means of Bayern Munich's Gerd Muller with 1972-73. Soon after renovating punishment kicks from the 35th in addition to 59th a few minutes, this 24-year-old Messi cracked goalkeeper Carlos Kameni, trashing this baseball in an empty online from the 64th small intended for his or her ninth do not lik tip on the year.Lionel Messi goals: https://youtu.be/3iLlqBrT0Io
+
